@@ -2,11 +2,11 @@
 |-------------|-----|-----------------|-----------|
 |dim-vocabs | \<list> | n_words_src n_words | Maximum items in vocabulary ordered by rank
 |dim-emb    | int     | dim_word | Size of embedding vector
-|dim-rnn    |         | | Size of rnn hidden state
-|enc-type   |         | | Type of encoder RNN : bidirectional, bi-unidirectional, alternating (s2s)
-|enc-cell   |         | | Type of RNN cell: gru, lstm, tanh (s2s)
+|dim-rnn    | int     | dim      | Size of rnn hidden state
+|enc-type   | str     | | Type of encoder RNN : bidirectional, bi-unidirectional, alternating (s2s)
+|enc-cell   | str     | encoder | Type of RNN cell: gru, lstm, tanh (s2s)
 |enc-cell-depth |     | | Number of tansitional cells in encoder layers (s2s)
-|enc-depth |          | | Number of encoder layers (s2s)
+|enc-depth |       | enc_depth | Number of encoder layers (s2s)
 |dec-cell |           | | Type of RNN cell: gru, lstm, tanh (s2s)
 |dec-cell-base-depth | | |Number of tansitional cells in first decoder layer (s2s)
 |dec-cell-high-depth | | | Number of tansitional cells in next decoder layers (s2s)
