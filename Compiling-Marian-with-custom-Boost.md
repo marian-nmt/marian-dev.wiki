@@ -14,7 +14,7 @@ Compile Marian:
 cd /path/to/marian-dev
 mkdir build
 cd build
-cmake .. -DBOOST_ROOT=/path/to/boost_1_64_0/lib64 
+cmake .. -DBOOST_ROOT=/path/to/boost_1_64_0
 make -j16
 ```
 
